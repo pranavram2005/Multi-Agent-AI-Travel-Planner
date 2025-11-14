@@ -45,6 +45,8 @@ htmlcov/
 backend/*.db
 backend/*.sqlite3
 backend/instance/
+backend/.env/
+backend/env
 
 # Environment files (keep examples)
 .env
